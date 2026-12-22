@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 records validatde,VALIDATION PASSED: 160 records,pass,normal-test.png
+T02,Missing or empty input,Empty input rejected,input file is empty,pass,empty-test.png
+T03,Constraint violation,Duplicate invoice ID rejected,Duplicate invoice_id INV-001,pass,duplicate-test.png
